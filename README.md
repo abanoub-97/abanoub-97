@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Abanoub
 
-<!--
-**abanoub-97/abanoub-97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data & AI Master's student at HETIC (Paris). Mechatronics engineer moving into data analytics, with experience in production data analysis in an international factory.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+SQL, Python (Pandas, NumPy, Matplotlib), Power BI, Jupyter Notebook.
+
+## Projects
+
+**France Energy Analysis** (Power BI): production, consumption and deficit/surplus of electricity in France, by region and by energy source.
+https://github.com/abanoub-97/France_Energy_Analysis
+
+**Superstore Analysis** (Python, Jupyter): sales analysis with charts by category, region and top products.
+https://github.com/abanoub-97/superstore_analysis
+
+## Now
+
+Master Data & Artificial Intelligence at HETIC (2026-2028). Looking for a work-study position (alternance) in data and AI.
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/abanoub-ashraf-0a4390186
